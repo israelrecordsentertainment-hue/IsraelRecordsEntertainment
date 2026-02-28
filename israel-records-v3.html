@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Israel Records Entertainment | שיאי ישראל</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;700;800;900&family=Frank+Ruhl+Libre:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#D4AF37;--gold-l:#F0D060;--gold-d:#A8860A;
+  --blue:#001B4E;--blue-m:#003087;--blue-b:#0057D9;
+  --white:#fff;--gray:#8A9BB5;--dark:#001233;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--blue);color:#fff;direction:rtl;overflow-x:hidden}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+.page{display:none;min-height:100vh}.page.active{display:block}
+
+/* HEADER */
+header{position:fixed;top:0;width:100%;z-index:1000;background:rgba(0,27,78,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(212,175,55,.3);padding:0 24px;height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo-wrap{display:flex;align-items:center;gap:10px;cursor:pointer;flex-shrink:0}
+.star-svg{width:40px;height:40px;filter:drop-shadow(0 0 8px var(--gold))}
+.logo-title{font-family:'Frank Ruhl Libre',serif;font-size:.85rem;font-weight:900}
+.logo-sub{font-size:.58rem;font-weight:700;color:var(--gold);letter-spacing:3px;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:1px;flex-wrap:nowrap;overflow-x:auto}
+nav a{color:rgba(255,255,255,.75);text-decoration:none;font-size:.72rem;font-weight:600;padding:5px 7px;border-radius:5px;transition:all .2s;cursor:pointer;white-space:nowrap}
+nav a:hover{color:#fff;background:rgba(255,255,255,.08)}nav a.active{color:var(--gold)}
+.hbtns{display:flex;gap:7px;flex-shrink:0}
+.btn-ol{border:1.5px solid rgba(212,175,55,.5);background:transparent;color:var(--gold);padding:6px 13px;border-radius:6px;font-family:'Heebo',sans-serif;font-size:.78rem;font-weight:700;cursor:pointer;transition:all .2s}
+.btn-ol:hover{border-color:var(--gold);background:rgba(212,175,55,.1)}
+.btn-gd{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:var(--blue);border:none;padding:6px 14px;border-radius:6px;font-family:'Heebo',sans-serif;font-size:.78rem;font-weight:800;cursor:pointer;box-shadow:0 0 14px rgba(212,175,55,.4);transition:all .2s}
+.btn-gd:hover{transform:translateY(-1px);box-shadow:0 0 22px rgba(212,175,55,.6)}
+
+/* BACK BUTTON */
+.back-btn{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8);padding:8px 18px;border-radius:8px;font-family:'Heebo',sans-serif;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .2s;margin-bottom:24px}
+.back-btn:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* HERO */
+.hero{min-height:100vh;background:radial-gradient(ellipse at 30% 50%,rgba(0,48,135,.8),var(--blue) 60%);display:flex;align-items:center;padding:100px 40px 60px;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;opacity:.04;background-image:repeating-linear-gradient(0deg,transparent,transparent 40px,rgba(255,255,255,.5) 40px,rgba(255,255,255,.5) 41px),repeating-linear-gradient(90deg,transparent,transparent 40px,rgba(255,255,255,.5) 40px,rgba(255,255,255,.5) 41px)}
+.hero-c{max-width:650px;position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(212,175,55,.15);border:1px solid rgba(212,175,55,.4);color:var(--gold);font-size:.76rem;font-weight:700;padding:5px 14px;border-radius:20px;margin-bottom:22px;letter-spacing:1.5px;animation:up .8s ease}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{font-family:'Frank Ruhl Libre',serif;font-size:3.4rem;font-weight:900;line-height:1.1;margin-bottom:18px;animation:up .8s ease .1s both}
+.gold{color:var(--gold);text-shadow:0 0 30px rgba(212,175,55,.5)}
+.hero p{font-size:1.05rem;color:rgba(255,255,255,.7);line-height:1.7;margin-bottom:32px;animation:up .8s ease .2s both}
+.hero-acts{display:flex;gap:12px;flex-wrap:wrap;animation:up .8s ease .3s both}
+.btn-lg{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:var(--blue);border:none;padding:14px 32px;border-radius:8px;font-family:'Heebo',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;transition:all .3s;box-shadow:0 0 28px rgba(212,175,55,.4)}
+.btn-lg:hover{transform:translateY(-3px);box-shadow:0 8px 38px rgba(212,175,55,.6)}
+.btn-lg-s{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.25);padding:14px 32px;border-radius:8px;font-family:'Heebo',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;transition:all .3s}
+.btn-lg-s:hover{background:rgba(255,255,255,.14);transform:translateY(-3px)}
+.hero-stats{display:flex;gap:36px;margin-top:50px;padding-top:36px;border-top:1px solid rgba(255,255,255,.1);animation:up .8s ease .4s both;flex-wrap:wrap}
+.hs-n{font-size:2rem;font-weight:900;color:var(--gold);line-height:1}.hs-l{font-size:.78rem;color:var(--gray);margin-top:3px}
+.hero-floats{position:absolute;left:5%;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(-50%)}50%{transform:translateY(-52%)}}
+.mc{background:rgba(0,18,51,.9);border:1px solid rgba(212,175,55,.3);border-radius:12px;padding:13px 17px;min-width:190px}
+.mc-i{font-size:1.4rem;margin-bottom:5px}.mc-t{font-size:.78rem;font-weight:700;color:var(--gold)}.mc-s{font-size:.7rem;color:var(--gray)}
+
+/* SECTIONS */
+.sec{padding:70px 40px}.sec-dk{background:var(--dark)}
+.eye{color:var(--gold);font-size:.73rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:10px;text-align:center}
+.stitle{font-family:'Frank Ruhl Libre',serif;font-size:2.3rem;font-weight:900;line-height:1.2;text-align:center}
+.sdesc{color:var(--gray);font-size:.95rem;margin-top:10px;max-width:480px;margin-inline:auto;text-align:center}
+.shdr{margin-bottom:50px}
+
+/* ACTION BUTTONS */
+.abtns{padding:56px 40px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap;background:linear-gradient(180deg,var(--blue),rgba(0,48,135,.3))}
+.abtn{flex:1;min-width:270px;max-width:400px;border-radius:16px;padding:34px 30px;cursor:pointer;transition:all .3s;text-align:center;border:none;font-family:'Heebo',sans-serif}
+.abtn.add{background:linear-gradient(135deg,#001B4E,#003087);border:2px solid rgba(212,175,55,.5);color:#fff}
+.abtn.brk{background:linear-gradient(135deg,var(--gold-d),var(--gold));color:var(--blue)}
+.abtn:hover{transform:translateY(-6px)}.abtn.add:hover{box-shadow:0 18px 56px rgba(212,175,55,.3)}.abtn.brk:hover{box-shadow:0 18px 56px rgba(212,175,55,.5)}
+.abtn-ic{font-size:2.8rem;margin-bottom:14px;display:block}.abtn-t{font-size:1.4rem;font-weight:900;margin-bottom:7px}.abtn-d{font-size:.88rem;opacity:.8;line-height:1.5}
+
+/* CATEGORIES */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.ccard{background:rgba(0,18,51,.7);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:26px 18px;text-align:center;cursor:pointer;transition:all .3s;text-decoration:none;color:#fff;display:block}
+.ccard:hover{border-color:var(--gold);background:rgba(0,48,135,.5);transform:translateY(-4px);box-shadow:0 8px 28px rgba(212,175,55,.2)}
+.ci{font-size:2.3rem;margin-bottom:10px}.cn{font-size:.93rem;font-weight:700;margin-bottom:3px}.cc{font-size:.73rem;color:var(--gold)}
+
+/* STEPS */
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative}
+.sgrid::before{content:'';position:absolute;top:38px;right:12.5%;left:12.5%;height:2px;background:linear-gradient(90deg,var(--gold),rgba(212,175,55,.2));z-index:0}
+.sc{text-align:center;position:relative;z-index:1}
+.sn{width:76px;height:76px;background:linear-gradient(135deg,var(--blue-m),var(--blue));border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;margin:0 auto 18px;box-shadow:0 0 18px rgba(212,175,55,.3)}
+.st{font-size:.95rem;font-weight:800;margin-bottom:7px}.sd{font-size:.8rem;color:var(--gray);line-height:1.5}
+
+/* AI */
+.ai-sec{background:radial-gradient(ellipse at center,rgba(0,87,217,.2),var(--blue) 70%);padding:70px 40px;text-align:center}
+.ai-orb{width:110px;height:110px;background:radial-gradient(circle,var(--blue-b),var(--blue-m));border-radius:50%;margin:0 auto 28px;display:flex;align-items:center;justify-content:center;font-size:2.8rem;box-shadow:0 0 56px rgba(0,87,217,.5);animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 56px rgba(0,87,217,.5)}50%{box-shadow:0 0 76px rgba(0,87,217,.7)}}
+.aif{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:44px}
+.aifc{background:rgba(0,18,51,.8);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:22px 26px;max-width:210px;text-align:right}
+.aifc-i{font-size:1.9rem;margin-bottom:10px}.aifc-t{font-size:.93rem;font-weight:800;margin-bottom:5px}.aifc-d{font-size:.78rem;color:var(--gray);line-height:1.5}
+
+/* CERTIFICATE SQUARE - with watermark */
+.cert-sq{
+  width:380px;max-width:100%;aspect-ratio:1/1;
+  background:linear-gradient(145deg,#FFFDF0,#FFF8D6);
+  border:3px solid var(--gold);border-radius:12px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:24px;text-align:center;color:var(--blue);
+  box-shadow:0 18px 70px rgba(212,175,55,.3);
+  position:relative;overflow:hidden;margin:0 auto;
+}
+.cert-sq::before{content:'';position:absolute;inset:7px;border:1.5px solid rgba(212,175,55,.4);border-radius:6px;pointer-events:none}
+.cert-wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:.07;font-family:'Frank Ruhl Libre',serif;font-size:3.5rem;font-weight:900;color:var(--gold-d);transform:rotate(-35deg);pointer-events:none;letter-spacing:4px}
+.cert-star{font-size:3rem;margin-bottom:6px;filter:drop-shadow(0 2px 8px rgba(212,175,55,.5))}
+.cert-brand{font-family:'Frank Ruhl Libre',serif;font-size:.8rem;font-weight:900;color:var(--gold-d);letter-spacing:2px;margin-bottom:1px}
+.cert-sub-he{font-size:.72rem;color:var(--gold-d);font-weight:700;margin-bottom:12px;letter-spacing:1px}
+.cert-div{width:60%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:8px auto}
+.cert-by{font-size:.62rem;color:#666;margin-bottom:5px}
+.cert-name{font-size:1rem;font-weight:900;color:var(--blue);margin-bottom:3px}
+.cert-rec{font-size:.72rem;color:#333;font-style:italic;line-height:1.4;margin-bottom:8px}
+.cert-foot{display:flex;justify-content:space-between;width:100%;font-size:.57rem;color:#999;margin-top:6px}
+.cert-copy{font-size:.55rem;color:#aaa;margin-top:4px}
+.cert-seal{position:absolute;bottom:-8px;left:-8px;font-size:5.5rem;opacity:.06;transform:rotate(-15deg)}
+
+/* GOLD/SILVER CERT VARIANTS */
+.cert-gold{border-color:var(--gold);box-shadow:0 0 20px rgba(212,175,55,.4)}
+.cert-silver{background:linear-gradient(145deg,#F5F5F5,#E8E8E8);border-color:#C0C0C0;box-shadow:0 0 12px rgba(192,192,192,.3)}
+.cert-silver .cert-star,.cert-silver .cert-brand,.cert-silver .cert-sub-he{color:#888}
+.cert-silver .cert-div{background:linear-gradient(90deg,transparent,#C0C0C0,transparent)}
+
+/* LEADERBOARD */
+.lb{background:rgba(0,18,51,.8);border:1px solid rgba(212,175,55,.2);border-radius:16px;overflow:hidden;max-width:800px;margin:0 auto}
+.lb-h{background:linear-gradient(135deg,var(--gold-d),var(--gold));padding:18px 26px;display:flex;align-items:center;gap:10px}
+.lb-ht{font-size:1.05rem;font-weight:900;color:var(--blue)}
+.lb-r{display:flex;align-items:center;gap:14px;padding:14px 26px;border-bottom:1px solid rgba(255,255,255,.05);transition:background .2s;cursor:pointer}
+.lb-r:hover{background:rgba(255,255,255,.04)}.lb-r:last-child{border-bottom:none}
+.lb-rk{font-size:1.2rem;font-weight:900;width:34px;text-align:center}
+.lb-av{width:42px;height:42px;background:linear-gradient(135deg,var(--blue-m),var(--blue-b));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem;border:2px solid rgba(212,175,55,.3);flex-shrink:0;overflow:hidden}
+.lb-in{flex:1}.lb-nm{font-weight:700;font-size:.93rem}.lb-rc{font-size:.76rem;color:var(--gray);margin-top:2px}
+.lb-bg{background:rgba(212,175,55,.15);border:1px solid rgba(212,175,55,.4);color:var(--gold);font-size:.7rem;font-weight:700;padding:3px 11px;border-radius:20px}
+.lb-empty{padding:44px;text-align:center;color:var(--gray);font-size:.93rem}
+
+/* CHALLENGE AREA */
+.challenge-cat{margin-bottom:40px}
+.chal-cat-title{font-size:1.2rem;font-weight:900;margin-bottom:20px;display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:2px solid rgba(212,175,55,.3)}
+.chal-podium{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.chal-card{background:rgba(0,18,51,.8);border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.chal-card.p1{border-color:var(--gold);box-shadow:0 0 20px rgba(212,175,55,.2)}
+.chal-card.p2{border-color:#C0C0C0}
+.chal-card.p3{border-color:#CD7F32}
+.chal-video{background:linear-gradient(135deg,#001233,#002060);height:160px;display:flex;align-items:center;justify-content:center;font-size:3rem;position:relative}
+.chal-place{position:absolute;top:10px;right:10px;font-size:1.4rem}
+.chal-info{padding:14px}
+.chal-name{font-size:.95rem;font-weight:800;margin-bottom:3px}
+.chal-result{font-size:.85rem;font-weight:700}
+.chal-result.g{color:var(--gold)}.chal-result.s{color:#C0C0C0}.chal-result.b{color:#CD7F32}
+.judge-strip{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.06);border-radius:10px;padding:12px;margin-top:12px}
+.judge-img{width:52px;height:52px;background:linear-gradient(135deg,#003087,#0057D9);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;flex-shrink:0}
+.judge-info{font-size:.75rem;line-height:1.6}.judge-title{font-weight:700;color:var(--gold);font-size:.72rem}
+.chal-empty{background:rgba(0,18,51,.6);border:2px dashed rgba(255,255,255,.1);border-radius:14px;padding:40px;text-align:center;color:var(--gray);font-size:.9rem}
+
+/* FORMS */
+.fg{margin-bottom:16px}
+.fl{display:block;font-size:.8rem;font-weight:700;color:var(--gray);margin-bottom:7px}
+.fi{width:100%;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12);border-radius:8px;padding:11px 14px;color:#fff;font-family:'Heebo',sans-serif;font-size:.93rem;direction:rtl;outline:none;transition:border-color .2s}
+.fi:focus{border-color:var(--gold)}.fi::placeholder{color:rgba(255,255,255,.3)}
+select.fi{cursor:pointer}option{background:var(--blue)}
+textarea.fi{resize:vertical;min-height:90px}
+.fsub{width:100%;background:linear-gradient(135deg,var(--gold),var(--gold-d));color:var(--blue);border:none;padding:13px;border-radius:8px;font-family:'Heebo',sans-serif;font-size:.97rem;font-weight:800;cursor:pointer;transition:all .2s;margin-top:6px}
+.fsub:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(212,175,55,.4)}
+
+/* MODAL */
+.mo{display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);z-index:2000;align-items:center;justify-content:center}
+.mo.open{display:flex}
+.mb{background:var(--dark);border:1px solid rgba(212,175,55,.3);border-radius:20px;padding:38px;max-width:470px;width:90%;position:relative;max-height:90vh;overflow-y:auto}
+.mc-close{position:absolute;top:12px;left:12px;background:none;border:none;color:var(--gray);font-size:1.3rem;cursor:pointer;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.mc-close:hover{background:rgba(255,255,255,.1);color:#fff}
+.ms{text-align:center;font-size:2.4rem;margin-bottom:10px}
+.mt{font-family:'Frank Ruhl Libre',serif;font-size:1.55rem;font-weight:900;text-align:center;margin-bottom:5px}
+.msub{text-align:center;color:var(--gray);font-size:.86rem;margin-bottom:26px}
+.tos-row{display:flex;align-items:flex-start;gap:9px;margin-top:12px;font-size:.78rem;color:var(--gray);line-height:1.5}
+.tos-row input{margin-top:2px;accent-color:var(--gold);cursor:pointer;flex-shrink:0}
+.tos-row a{color:var(--gold);cursor:pointer;text-decoration:underline}
+.mswitch{text-align:center;margin-top:16px;font-size:.83rem;color:var(--gray)}
+.mswitch a{color:var(--gold);cursor:pointer}
+
+/* SUBMIT PAGE */
+.sc-card{background:rgba(0,18,51,.8);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:32px;margin-bottom:22px}
+.sc-title{font-size:1.05rem;font-weight:800;margin-bottom:18px;display:flex;align-items:center;gap:9px}
+.up-area{border:2px dashed rgba(212,175,55,.4);border-radius:12px;padding:36px;text-align:center;cursor:pointer;transition:all .2s;margin-bottom:14px}
+.up-area:hover{border-color:var(--gold);background:rgba(212,175,55,.05)}
+.up-i{font-size:2.8rem;margin-bottom:10px}.up-t{font-size:.97rem;font-weight:700;margin-bottom:5px}.up-d{font-size:.8rem;color:var(--gray)}
+.req{padding:14px;background:rgba(212,175,55,.08);border-radius:8px;border:1px solid rgba(212,175,55,.2)}
+.req-t{font-size:.8rem;font-weight:700;color:var(--gold);margin-bottom:7px}
+.req p{font-size:.78rem;color:var(--gray);line-height:1.9}
+
+/* PROFILE */
+.ph-card{background:linear-gradient(135deg,rgba(0,48,135,.6),rgba(0,18,51,.9));border:1px solid rgba(212,175,55,.2);border-radius:20px;padding:34px;display:flex;align-items:flex-start;gap:26px;margin-bottom:30px;flex-wrap:wrap}
+.pav-wrap{position:relative;flex-shrink:0}
+.pav{width:92px;height:92px;background:linear-gradient(135deg,var(--gold-d),var(--gold));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.6rem;box-shadow:0 0 28px rgba(212,175,55,.4);overflow:hidden;background-size:cover;background-position:center}
+.pav-btn{position:absolute;bottom:0;right:0;background:var(--gold);border:none;border-radius:50%;width:26px;height:26px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.85rem;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.p-info{flex:1}
+.p-info h2{font-size:1.7rem;font-weight:900;margin-bottom:3px}
+.p-info p{color:var(--gray);font-size:.88rem}
+.pbio{font-size:.83rem;color:rgba(255,255,255,.7);margin-top:7px;font-style:italic;cursor:pointer}
+.pbio-ed{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:9px 13px;color:#fff;font-family:'Heebo',sans-serif;font-size:.83rem;width:100%;margin-top:7px;direction:rtl;outline:none;resize:none;display:none}
+.pbio-ed:focus{border-color:var(--gold)}
+.psr{display:flex;gap:26px;margin-top:14px;flex-wrap:wrap}
+.ps-n{font-size:1.4rem;font-weight:900;color:var(--gold)}.ps-l{font-size:.7rem;color:var(--gray)}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.cm{background:linear-gradient(145deg,#FFFDF0,#FFF8D6);border:2px solid var(--gold);border-radius:12px;padding:18px;color:var(--blue);text-align:center;position:relative;overflow:hidden;cursor:pointer;transition:all .3s}
+.cm:hover{transform:translateY(-4px);box-shadow:0 12px 38px rgba(212,175,55,.3)}
+.cm::before{content:'';position:absolute;inset:5px;border:1px solid rgba(212,175,55,.3);border-radius:7px;pointer-events:none}
+.cm.gold-cert{border-color:var(--gold);box-shadow:0 0 16px rgba(212,175,55,.35)}
+.cm.silver-cert{background:linear-gradient(145deg,#F5F5F5,#E8E8E8);border-color:#C0C0C0}
+.cm.silver-cert .cm-star{filter:grayscale(1)}
+.cm-star{font-size:1.7rem;margin-bottom:5px}
+.cm-brand{font-size:.58rem;color:var(--gold-d);font-weight:700;letter-spacing:1px;margin-bottom:5px}
+.cm-rec{font-size:.83rem;font-weight:800;color:var(--blue);margin-bottom:3px;line-height:1.3}
+.cm-date{font-size:.63rem;color:#888}
+.cm-seal{position:absolute;bottom:5px;left:7px;font-size:2.3rem;opacity:.07}
+.cm-wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:.05;font-family:'Frank Ruhl Libre',serif;font-size:2rem;font-weight:900;color:var(--gold-d);transform:rotate(-35deg);pointer-events:none}
+
+/* SHOP - A4 CERT */
+.shop-cert-a4{
+  width:100%;max-width:600px;
+  background:linear-gradient(135deg,#fff,#f8f9fa);
+  border:4px solid var(--gold);
+  border-radius:8px;
+  padding:40px;
+  color:var(--blue);
+  margin:0 auto;
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+  font-family:'Heebo',sans-serif;
+  box-shadow:0 20px 60px rgba(212,175,55,.2);
+}
+.shop-cert-a4::before{
+  content:'';position:absolute;inset:12px;
+  border:2px solid rgba(212,175,55,.4);
+  border-radius:6px;pointer-events:none;
+}
+.shop-cert-a4::after{
+  content:'✡️';position:absolute;right:20px;bottom:20px;font-size:6rem;opacity:.08;color:var(--gold-d);transform:rotate(-15deg);pointer-events:none;
+}
+.shop-cert-a4 .top-stripe{height:16px;background:repeating-linear-gradient(90deg,var(--gold) 0px,var(--gold) 33%,#fff 33%,#fff 66%,var(--gold) 66%,var(--gold) 100%);margin:-40px -40px 32px;position:relative;top:0}
+.shop-cert-a4 .bot-stripe{height:16px;background:repeating-linear-gradient(90deg,var(--gold) 0px,var(--gold) 33%,#fff 33%,#fff 66%,var(--gold) 66%,var(--gold) 100%);margin:32px -40px -40px}
+.a4-star{font-size:4.5rem;margin-bottom:10px;filter:drop-shadow(0 4px 15px rgba(212,175,55,.4))}
+.a4-brand{font-family:'Frank Ruhl Libre',serif;font-size:1.3rem;font-weight:900;color:var(--gold-d);letter-spacing:4px;margin-bottom:4px;text-transform:uppercase}
+.a4-sub{font-size:.9rem;color:var(--gold-d);font-weight:700;letter-spacing:3px;margin-bottom:24px;text-transform:uppercase}
+.a4-div{width:75%;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:16px auto}
+.a4-by{font-size:.95rem;color:#444;margin-bottom:10px;font-weight:700}
+.a4-name{font-size:2.2rem;font-weight:900;color:var(--blue);margin-bottom:10px;text-shadow:0 2px 4px rgba(0,0,0,.1)}
+.a4-rec{font-size:1.1rem;color:#333;font-style:italic;line-height:1.7;margin-bottom:16px}
+.a4-wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:.07;font-family:'Frank Ruhl Libre',serif;font-size:5.5rem;font-weight:900;color:var(--gold-d);transform:rotate(-35deg);pointer-events:none;letter-spacing:6px}
+.a4-foot{display:flex;justify-content:space-between;font-size:.75rem;color:#888;margin-top:16px}
+.a4-copy{font-size:.7rem;color:#aaa;margin-top:8px}
+.a4-flag{width:60px;height:40px;background:linear-gradient(#fff,#fff),linear-gradient(180deg,#0038b8,#0038b8);background-size:100% 33%,100% 33%;background-position:0 0,0 100%;background-repeat:no-repeat;border:1px solid #0038b8;border-radius:4px;margin:0 auto 16px}
+.a4-seal{position:absolute;left:20px;bottom:20px;width:80px;height:80px;border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:var(--gold);opacity:.8}
+
+/* FORUM */
+.ft{background:rgba(0,18,51,.7);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:18px 22px;margin-bottom:10px;cursor:pointer;transition:all .2s;display:flex;align-items:center;gap:14px}
+.ft:hover{border-color:rgba(212,175,55,.3);background:rgba(0,48,135,.3)}
+.ft-av{width:40px;height:40px;background:linear-gradient(135deg,var(--blue-m),var(--blue-b));border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:1rem}
+.ft-in{flex:1}.ft-t{font-weight:700;font-size:.93rem;margin-bottom:3px}.ft-m{font-size:.73rem;color:var(--gray)}
+.ft-r{text-align:center;font-size:.76rem;color:var(--gray)}
+.ft-r strong{display:block;font-size:1rem;color:var(--gold)}
+
+/* TABS */
+.tabs{display:flex;gap:9px;margin-bottom:26px;flex-wrap:wrap}
+.tab{padding:7px 18px;border-radius:20px;cursor:pointer;font-size:.83rem;font-weight:700;border:1.5px solid rgba(255,255,255,.12);background:transparent;color:var(--gray);font-family:'Heebo',sans-serif;transition:all .2s}
+.tab.active,.tab:hover{border-color:var(--gold);color:var(--gold);background:rgba(212,175,55,.08)}
+
+/* CONTACT */
+.cgrd{display:grid;grid-template-columns:1fr 1.5fr;gap:36px}
+.ci-card{background:rgba(0,18,51,.8);border:1px solid rgba(212,175,55,.2);border-radius:16px;padding:28px}
+.ci-item{display:flex;align-items:flex-start;gap:12px;margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.06)}
+.ci-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.ci-ic{font-size:1.4rem;flex-shrink:0;margin-top:2px}
+.ci-lb{font-size:.73rem;color:var(--gold);font-weight:700;margin-bottom:3px}
+.ci-vl{font-size:.88rem;line-height:1.5}
+.cf-card{background:rgba(0,18,51,.8);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:28px}
+
+/* ABOUT */
+.ab-hero{background:linear-gradient(135deg,rgba(0,48,135,.5),rgba(0,18,51,.9));border:1px solid rgba(212,175,55,.2);border-radius:20px;padding:50px;text-align:center;margin-bottom:36px}
+.ab-mono{font-size:1.02rem;line-height:2;color:rgba(255,255,255,.85);max-width:720px;margin:0 auto}
+.ab-vals{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;margin-top:36px}
+.ab-v{background:rgba(0,18,51,.7);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:22px;text-align:center}
+.ab-vi{font-size:1.9rem;margin-bottom:9px}.ab-vt{font-size:.93rem;font-weight:800;margin-bottom:5px}.ab-vd{font-size:.78rem;color:var(--gray);line-height:1.5}
+
+/* LEGAL */
+.legal-c{background:rgba(0,18,51,.8);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:32px;margin-bottom:20px}
+.legal-h{font-size:1.05rem;font-weight:800;color:var(--gold);margin-bottom:10px;padding-bottom:7px;border-bottom:1px solid rgba(212,175,55,.2)}
+.legal-p{font-size:.83rem;color:var(--gray);line-height:1.8;margin-bottom:9px}
+.legal-p strong{color:#fff}
+
+/* STATS */
+.scards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px;margin-bottom:36px}
+.scard{background:rgba(0,18,51,.8);border:1px solid rgba(212,175,55,.2);border-radius:14px;padding:26px;text-align:center}
+.scard-n{font-size:2.4rem;font-weight:900;color:var(--gold);line-height:1}.scard-l{font-size:.78rem;color:var(--gray);margin-top:5px}
+
+/* ARCHIVE */
+.arch-ph{background:rgba(0,18,51,.7);border:2px dashed rgba(255,255,255,.12);border-radius:16px;padding:56px;text-align:center}
+
+/* FAQ */
+.faq-i{background:rgba(0,18,51,.7);border:1px solid rgba(255,255,255,.07);border-radius:12px;margin-bottom:9px;overflow:hidden}
+.faq-q{padding:16px 22px;font-weight:700;font-size:.93rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:background .2s}
+.faq-q:hover{background:rgba(0,48,135,.3)}
+.faq-a{padding:0 22px;max-height:0;overflow:hidden;transition:all .3s;color:var(--gray);font-size:.86rem;line-height:1.7}
+.faq-a.open{padding:0 22px 16px;max-height:400px}
+
+/* PAYMENT */
+.pops{display:flex;gap:11px;margin-bottom:18px;flex-wrap:wrap}
+.pop{flex:1;min-width:110px;border:2px solid rgba(255,255,255,.12);border-radius:10px;padding:13px;text-align:center;cursor:pointer;transition:all .2s;background:rgba(255,255,255,.04);font-size:.83rem;font-weight:700}
+.pop:hover,.pop.sel{border-color:var(--gold);background:rgba(212,175,55,.1);color:var(--gold)}
+.pop-i{font-size:1.4rem;margin-bottom:5px}
+
+/* INNER PAGE */
+.ip{padding:96px 40px 56px;max-width:880px;margin:0 auto}
+.ip-w{padding:96px 40px 56px;max-width:1100px;margin:0 auto}
+.pt{font-family:'Frank Ruhl Libre',serif;font-size:2.1rem;font-weight:900;margin-bottom:7px}
+.pst{color:var(--gray);margin-bottom:36px;font-size:.93rem}
+
+/* FOOTER */
+footer{background:#000818;border-top:1px solid rgba(212,175,55,.15);padding:56px 40px 22px}
+.fg-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:44px}
+.fbp{color:var(--gray);font-size:.83rem;line-height:1.7;margin-top:10px}
+.fc h4{font-size:.8rem;font-weight:700;color:var(--gold);margin-bottom:14px;letter-spacing:1px}
+.fc a{display:block;color:var(--gray);text-decoration:none;font-size:.8rem;margin-bottom:9px;transition:color .2s;cursor:pointer}
+.fc a:hover{color:#fff}
+.fbot{border-top:1px solid rgba(255,255,255,.07);padding-top:22px;display:flex;justify-content:space-between;align-items:center;font-size:.73rem;color:var(--gray)}
+
+/* TOAST */
+.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(100px);background:linear-gradient(135deg,var(--gold-d),var(--gold));color:var(--blue);padding:12px 26px;border-radius:8px;font-weight:700;font-size:.88rem;box-shadow:0 8px 30px rgba(0,0,0,.3);transition:transform .4s;z-index:9999}
+.toast.show{transform:translateX(-50%) translateY(0)}
+
+/* PDF MODAL */
+.pm-wrap{display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);z-index:3000;align-items:center;justify-content:center}
+.pm-wrap.open{display:flex}
+
+/* EMPTY STATE */
+.empty{background:rgba(0,18,51,.7);border:2px dashed rgba(255,255,255,.12);border-radius:16px;padding:44px;text-align:center;color:var(--gray)}
+.empty-i{font-size:2.8rem;margin-bottom:10px}.empty-t{font-size:.97rem;font-weight:700;margin-bottom:7px}.empty-d{font-size:.83rem;margin-bottom:18px}
+
+/* RESPONSIVE */
+@media(max-width:860px){.hero{padding:96px 20px 56px}.hero h1{font-size:2.5rem}.hero-floats{display:none}.sgrid{grid-template-columns:repeat(2,1fr)}.sgrid::before{display:none}.fg-grid{grid-template-columns:1fr 1fr}.cgrd{grid-template-columns:1fr}header{padding:0 14px}nav{display:none}.chal-podium{grid-template-columns:1fr}}
+@media(max-width:560px){.sec{padding:56px 18px}.ip,.ip-w{padding:96px 18px 56px}.abtns{padding:36px 18px}.cgrid{grid-template-columns:repeat(2,1fr)}.hero-stats{gap:22px}}
+</style>
+</head>
+<body>
+
+<!-- ====== HEADER ====== -->
+<header>
+  <a class="logo-wrap" onclick="nav('home')">
+    <svg class="star-svg" viewBox="0 0 100 100" fill="none">
+      <polygon points="50,8 90,72 10,72" fill="none" stroke="url(#g)" stroke-width="3.5"/>
+      <polygon points="50,92 10,28 90,28" fill="none" stroke="url(#g)" stroke-width="3.5"/>
+      <circle cx="50" cy="50" r="9" fill="url(#g)" opacity=".4"/>
+      <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0D060"/><stop offset="50%" stop-color="#D4AF37"/><stop offset="100%" stop-color="#A8860A"/></linearGradient></defs>
+    </svg>
+    <div><div class="logo-title">Israel Records Entertainment</div><div class="logo-sub">שיאי ישראל</div></div>
+  </a>
+  <nav>
+    <a onclick="nav('home')" id="n-home" class="active">ראשי</a>
+    <a onclick="nav('categories')" id="n-categories">קטגוריות</a>
+    <a onclick="nav('challenges')" id="n-challenges">אזור האתגרים</a>
+    <a onclick="nav('forum')" id="n-forum">פורום</a>
+    <a onclick="nav('leaderboard')" id="n-leaderboard">לוח שיאנים</a>
+    <a onclick="nav('shop')" id="n-shop">חנות</a>
+    <a onclick="nav('archive')" id="n-archive">ארכיון</a>
+    <a onclick="nav('stats')" id="n-stats">סטטיסטיקות</a>
+    <a onclick="nav('about')" id="n-about">אודות</a>
+    <a onclick="nav('faq')" id="n-faq">שאלות נפוצות</a>
+    <a onclick="nav('profile')" id="n-profile">פרופיל</a>
+  </nav>
+  <div class="hbtns">
+    <button class="btn-ol" onclick="openAuth('login')">כניסה</button>
+    <button class="btn-gd" onclick="openAuth('register')">הצטרף</button>
+  </div>
+</header>
+
+<!-- ====== HOME ====== -->
+<div id="page-home" class="page active">
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-c">
+      <div class="badge">🏆 פלטפורמת השיאים הישראלית הרשמית</div>
+      <h1>שבור שיאים<br><span class="gold">והפוך לאגדה ישראלית.</span></h1>
+      <p>הפלטפורמה הישראלית הראשונה לשיאים מאומתים על ידי AI. תעד, שלח, קבל תעודה רשמית.</p>
+      <div class="hero-acts">
+        <button class="btn-lg" onclick="nav('submit')">📹 שבור שיא עכשיו</button>
+        <button class="btn-lg-s" onclick="nav('categories')">גלה קטגוריות</button>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hs-n" id="stat-records">0</div><div class="hs-l">שיאים מאושרים</div></div>
+        <div><div class="hs-n" id="stat-users">0</div><div class="hs-l">שיאנים רשומים</div></div>
+        <div><div class="hs-n">100%</div><div class="hs-l">דיוק שופט AI</div></div>
+      </div>
+    </div>
+    <div class="hero-floats">
+      <div class="mc"><div class="mc-i">🤖</div><div class="mc-t">שופט AI חכם</div><div class="mc-s">אישור תוך דקות</div></div>
+      <div class="mc"><div class="mc-i">🎖️</div><div class="mc-t">תעודה דיגיטלית</div><div class="mc-s">נשלחת למייל</div></div>
+      <div class="mc"><div class="mc-i">🇮🇱</div><div class="mc-t">100% ישראלי</div><div class="mc-s">מוכר רשמית</div></div>
+    </div>
+  </section>
+
+  <div class="abtns">
+    <button class="abtn add" onclick="nav('submit')"><span class="abtn-ic">➕</span><div class="abtn-t">הוסף שיא חדש</div><div class="abtn-d">יש לך הישג ייחודי? הוסף קטגוריה ורשום את עצמך כראשון!</div></button>
+    <button class="abtn brk" onclick="nav('challenges')"><span class="abtn-ic">⚡</span><div class="abtn-t">שבור שיא קיים</div><div class="abtn-d">כנס לאזור האתגרים, מצא שיא ותפוס את הכתר!</div></button>
+  </div>
+
+  <section class="sec sec-dk">
+    <div class="shdr"><div class="eye">🏅 קטגוריות</div><h2 class="stitle">באיזה תחום אתה מצטיין?</h2></div>
+    <div class="cgrid" id="home-cats"></div>
+  </section>
+
+  <section class="sec">
+    <div class="shdr"><div class="eye">📋 איך זה עובד</div><h2 class="stitle">4 צעדים לשיאן ישראל</h2></div>
+    <div class="sgrid">
+      <div class="sc"><div class="sn">📝</div><div class="st">הירשם בחינם</div><div class="sd">צור פרופיל עם תמונה וביו</div></div>
+      <div class="sc"><div class="sn">📹</div><div class="st">תעד בסרטון</div><div class="sd">צלם את ניסיון השיא</div></div>
+      <div class="sc"><div class="sn">🤖</div><div class="st">שופט AI בודק</div><div class="sd">מנתח ומאמת תוך דקות</div></div>
+      <div class="sc"><div class="sn">🎖️</div><div class="st">קבל תעודה</div><div class="sd">תעודה דיגיטלית למייל</div></div>
+    </div>
+  </section>
+
+  <section class="ai-sec">
+    <div class="eye">🤖 שופט AI</div>
+    <h2 class="stitle" style="margin-bottom:14px">הטכנולוגיה שמאחורי השיאים</h2>
+    <p style="color:var(--gray);max-width:480px;margin:0 auto 28px;line-height:1.7">שופט ה-AI מנתח כל סרטון בזמן אמת, מאמת את השיא ומוציא אישור רשמי תוך דקות</p>
+    <div class="ai-orb">🤖</div>
+    <div class="aif">
+      <div class="aifc"><div class="aifc-i">👁️</div><div class="aifc-t">ניתוח ויזואלי</div><div class="aifc-d">מזהה תנועות ומדידות בדיוק 100%</div></div>
+      <div class="aifc"><div class="aifc-i">⏱️</div><div class="aifc-t">מדידת זמן</div><div class="aifc-d">עד מאית שנייה</div></div>
+      <div class="aifc"><div class="aifc-i">🛡️</div><div class="aifc-t">מניעת זיוף</div><div class="aifc-d">מזהה עריכה ומניפולציות</div></div>
+      <div class="aifc"><div class="aifc-i">📊</div><div class="aifc-t">השוואת נתונים</div><div class="aifc-d">משווה מול כל השיאים הקיימים</div></div>
+    </div>
+  </section>
+
+  <!-- CERT PREVIEW -->
+  <section class="sec sec-dk" style="text-align:center">
+    <div class="shdr"><div class="eye">🎖️ תעודה דיגיטלית</div><h2 class="stitle">כך נראית תעודת השיאן שלך</h2></div>
+    <div class="cert-sq">
+      <div class="cert-wm">שיאי ישראל</div>
+      <div class="cert-star">✡️</div>
+      <div class="cert-brand">Israel Records Entertainment</div>
+      <div class="cert-sub-he">שיאי ישראל</div>
+      <div class="cert-div"></div>
+      <div class="cert-by">מוענק ל</div>
+      <div class="cert-name">ישראל ישראלי</div>
+      <div class="cert-rec">שיא ישראל בהחזקת נשימה מתחת למים – 8 דקות ו-42 שניות<br>הושג ע"י ישראל ישראלי<br>חולון, ישראל</div>
+      <div class="cert-div"></div>
+      <div class="cert-foot"><span>מספר תעודה: IRE-2026-4821</span><span>ינואר 2026</span></div>
+      <div class="cert-copy">Israel Records Entertainment 2026 © כל הזכויות שמורות • עם ישראל חי 🇮🇱</div>
+      <div class="cert-seal">✡️</div>
+    </div>
+    <div style="margin-top:28px;color:var(--gray);font-size:.83rem">
+      <p>⚠️ תעודת הדגמה בלבד — התעודה האמיתית נשלחת למייל לאחר אישור השיא</p>
+      <p>הירשם ושבור שיא כדי לקבל את התעודה הרשמית שלך!</p>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD PREVIEW -->
+  <section class="sec">
+    <div class="shdr"><div class="eye">👑 שיאנים</div><h2 class="stitle">לוח השיאנים המובילים</h2></div>
+    <div class="lb"><div class="lb-h"><span style="font-size:1.3rem">🏆</span><span class="lb-ht">טבלת שיאנים ישראל 2026</span></div><div class="lb-empty">עדיין לא נרשמו שיאים. היה הראשון לשבור שיא! 🚀</div></div>
+  </section>
+
+  <footer>
+    <div class="fg-grid">
+      <div><div class="logo-title">Israel Records Entertainment</div><div class="logo-sub" style="font-size:.58rem">שיאי ישראל</div><p class="fbp">הפלטפורמה הישראלית הרשמית לשיאים מאומתים.</p></div>
+      <div class="fc"><h4>שיאים</h4><a onclick="nav('categories')">קטגוריות</a><a onclick="nav('challenges')">אזור האתגרים</a><a onclick="nav('leaderboard')">לוח שיאנים</a><a onclick="nav('archive')">ארכיון</a></div>
+      <div class="fc"><h4>משתמשים</h4><a onclick="openAuth('register')">הרשמה</a><a onclick="openAuth('login')">כניסה</a><a onclick="nav('shop')">חנות</a><a onclick="nav('stats')">סטטיסטיקות</a></div>
+      <div class="fc"><h4>מידע</h4><a onclick="nav('faq')">שאלות נפוצות</a><a onclick="nav('contact')">צור קשר</a><a onclick="nav('privacy')">פרטיות</a><a onclick="nav('tos')">תנאי שימוש</a><a onclick="nav('about')">אודות</a></div>
+    </div>
+    <div class="fbot"><div>Israel Records Entertainment 2026 © כל הזכויות שמורות</div><div>🇮🇱 עם ישראל חי</div></div>
+  </footer>
+</div>
+
+<!-- ====== CATEGORIES ====== -->
+<div id="page-categories" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">🏅 קטגוריות שיאים</h1>
+    <p class="pst">בחר קטגוריה ושלח את ניסיון השיא שלך</p>
+    <div class="cgrid" id="cats-full" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))"></div>
+  </div>
+</div>
+
+<!-- ====== CATEGORY VIEW ====== -->
+<div id="page-category-view" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('categories')">← חזור לקטגוריות</button>
+    <h1 class="pt" id="cat-title">🏅 שיאים בקטגוריה</h1>
+    <p class="pst" id="cat-desc">השיאים הנמדגים בקטגוריה זו</p>
+    <div id="category-content">
+      <div class="empty"><div class="empty-i">🏆</div><div class="empty-t">עדיין אין שיאים בקטגוריה זו</div><div class="empty-d">היה הראשון לשבור שיא בקטגוריה זו!</div><button class="btn-lg" onclick="nav('submit')">📹 שלח שיא ראשון</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== CHALLENGES ====== -->
+<div id="page-challenges" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">⚡ אזור האתגרים</h1>
+    <p class="pst">שיאים פעילים — אתגר ושבור! מתעדכן 24/7</p>
+    <div id="challenge-content">
+      <div class="empty"><div class="empty-i">⚡</div><div class="empty-t">עדיין אין שיאים לאתגר</div><div class="empty-d">ברגע שישוברו שיאים ראשונים, הם יופיעו כאן</div><button class="btn-lg" onclick="nav('submit')">הגש שיא ראשון!</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== SUBMIT ====== -->
+<div id="page-submit" class="page">
+  <div class="ip">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <div class="badge" style="margin-bottom:14px">📹 הגשת שיא</div>
+    <h1 class="pt">שלח את ניסיון השיא שלך</h1>
+    <p class="pst">מלא פרטים, העלה סרטון, ושופט ה-AI יבדוק תוך דקות</p>
+    <div class="sc-card">
+      <div class="sc-title">🏅 פרטי השיא</div>
+      <div class="fg"><label class="fl">קטגוריה</label><select class="fi"><option>בחר קטגוריה...</option><option>💪 כוח וסיבולת</option><option>🧠 זיכרון ומוח</option><option>🎨 אמנות ויצירה</option><option>🍔 אוכל ואכילה</option><option>⚽ ספורט</option><option>🎭 בידור ומופעים</option><option>🔬 מדע וטכנולוגיה</option></select></div>
+      <div class="fg"><label class="fl">תיאור השיא (בעברית)</label><input class="fi" type="text" placeholder="לדוגמה: החזקת נשימה מתחת למים"></div>
+      <div class="fg"><label class="fl">הישג (מספר/זמן)</label><input class="fi" type="text" placeholder="לדוגמה: 8 דקות ו-42 שניות"></div>
+      <div class="fg"><label class="fl">שיא חדש או שבירה?</label><select class="fi"><option>שיא חדש לגמרי</option><option>שבירת שיא קיים</option></select></div>
+    </div>
+    <div class="sc-card">
+      <div class="sc-title">📹 העלאת סרטון ותמונות</div>
+      <div class="up-area" onclick="toast('בחר קובץ וידאו...')"><div class="up-i">🎬</div><div class="up-t">גרור סרטון לכאן או לחץ לבחירה</div><div class="up-d">MP4, MOV, AVI עד 500MB • 720p מינימום</div></div>
+      <div class="up-area" onclick="toast('בחר תמונות...')" style="padding:22px"><div class="up-i" style="font-size:2rem">🖼️</div><div class="up-t">העלה תמונות (אופציונלי)</div><div class="up-d">JPG, PNG עד 10MB לתמונה</div></div>
+      <div class="fg" style="margin-top:14px"><label class="fl">או הדבק קישור YouTube</label><input class="fi" type="url" placeholder="https://youtube.com/watch?v=..."></div>
+      <div class="req"><div class="req-t">📋 דרישות לסרטון:</div><p>✓ תאורה טובה וברורה<br>✓ כל הניסיון ברצף ללא הפסקה<br>✓ שעון/טיימר גלוי (לשיאי זמן)<br>✓ עד 2 עדים גלויים בסרטון</p></div>
+    </div>
+    <div class="sc-card">
+      <div class="sc-title">📧 פרטים לתעודה</div>
+      <div class="fg"><label class="fl">שם מלא (יופיע בתעודה)</label><input class="fi" type="text" placeholder="השם שלך בעברית"></div>
+      <div class="fg"><label class="fl">כתובת מייל</label><input class="fi" type="email" placeholder="your@email.com"></div>
+      <div class="fg"><label class="fl">עיר</label><input class="fi" type="text" placeholder="תל אביב, ירושלים..."></div>
+    </div>
+    <button class="btn-lg" style="width:100%" onclick="nav('ai-judge')">🚀 שלח לאישור שופט AI</button>
+  </div>
+</div>
+
+<!-- ====== AI JUDGE ====== -->
+<div id="page-ai-judge" class="page">
+  <div class="ip" style="text-align:center">
+    <button class="back-btn" onclick="nav('submit')" style="margin:0 auto 24px">← חזור</button>
+    <div class="eye">🤖 שופט AI</div>
+    <h2 class="stitle" style="margin-bottom:36px">מנתח את הסרטון שלך...</h2>
+    <div style="background:rgba(0,18,51,.9);border:1px solid rgba(0,87,217,.4);border-radius:20px;padding:44px;max-width:680px;margin:0 auto">
+      <div class="ai-orb" style="margin-bottom:18px">🤖</div>
+      <div style="font-size:1.05rem;font-weight:700;margin-bottom:7px">שופט ה-AI בודק את הסרטון שלך</div>
+      <div style="color:var(--gray);font-size:.86rem;margin-bottom:22px">אנא המתן, התהליך אורך 2-3 דקות</div>
+      <div style="width:100%;max-width:380px;background:rgba(255,255,255,.1);border-radius:999px;height:7px;overflow:hidden;margin:0 auto"><div style="height:100%;background:linear-gradient(90deg,var(--blue-b),var(--gold));border-radius:999px;animation:prog 3s ease forwards;width:0" id="pbar"></div></div>
+      <div style="font-size:.78rem;color:var(--gray);margin-top:7px">87% הושלם</div>
+      <div style="margin-top:28px;text-align:right">
+        <div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span style="font-size:1.1rem">✅</span><span style="font-size:.88rem">איכות סרטון</span><span style="margin-right:auto;color:#4CAF50;font-weight:700;font-size:.78rem">עבר</span></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span style="font-size:1.1rem">✅</span><span style="font-size:.88rem">זיהוי פעולה וסיווג</span><span style="margin-right:auto;color:#4CAF50;font-weight:700;font-size:.78rem">עבר</span></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span style="font-size:1.1rem">✅</span><span style="font-size:.88rem">מדידת ביצועים</span><span style="margin-right:auto;color:#4CAF50;font-weight:700;font-size:.78rem">עבר</span></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span style="font-size:1.1rem">✅</span><span style="font-size:.88rem">בדיקת זיוף</span><span style="margin-right:auto;color:#4CAF50;font-weight:700;font-size:.78rem">עבר</span></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span style="font-size:1.1rem">✅</span><span style="font-size:.88rem">2 עדים + מועמד</span><span style="margin-right:auto;color:#4CAF50;font-weight:700;font-size:.78rem">עבר</span></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span style="font-size:1.1rem">✅</span><span style="font-size:.88rem">תאורה וTYME</span><span style="margin-right:auto;color:#4CAF50;font-weight:700;font-size:.78rem">עבר</span></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:9px 0"><span style="font-size:1.1rem">⏳</span><span style="font-size:.88rem">השוואה מול שיאים קיימים</span><span style="margin-right:auto;color:var(--gold);font-weight:700;font-size:.78rem">בודק...</span></div>
+      </div>
+      <div style="margin-top:32px;padding:26px;background:rgba(0,200,100,.08);border:1px solid rgba(0,200,100,.3);border-radius:12px">
+        <div style="font-size:1.9rem;margin-bottom:9px">🎉</div>
+        <div style="font-size:1.1rem;font-weight:900;color:#4CAF50;margin-bottom:7px">שיא מאושר!</div>
+        <div style="font-size:.88rem;color:var(--gray);margin-bottom:18px">שופט ה-AI אישר את השיא שלך. התעודה נשלחת למייל!</div>
+        <button class="btn-lg" onclick="nav('profile')">🎖️ צפה בתעודה שלי</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== PROFILE ====== -->
+<div id="page-profile" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <div class="ph-card">
+      <div class="pav-wrap">
+        <div class="pav" id="pav">👨</div>
+        <button class="pav-btn" onclick="document.getElementById('avFile').click()">📷</button>
+        <input type="file" id="avFile" accept="image/*" style="display:none" onchange="handleAv(event)">
+      </div>
+      <div class="p-info" style="flex:1">
+        <h2 id="pname">ישראל ישראלי</h2>
+        <p>🇮🇱 ישראל • חבר מ-2026</p>
+        <div class="pbio" id="pbio-d" onclick="editBio()" title="לחץ לעריכה">לחץ כאן להוספת ביוגרפיה...</div>
+        <textarea class="pbio-ed" id="pbio-e" rows="3" placeholder="ספר על עצמך..." onblur="saveBio()"></textarea>
+        <div class="psr">
+          <div><div class="ps-n" id="u-recs">0</div><div class="ps-l">שיאים</div></div>
+          <div><div class="ps-n">0</div><div class="ps-l">שיאי עולם</div></div>
+          <div><div class="ps-n">-</div><div class="ps-l">דירוג לאומי</div></div>
+        </div>
+      </div>
+      <button class="btn-gd" style="align-self:flex-start" onclick="nav('submit')">+ שלח שיא חדש</button>
+    </div>
+    <h2 style="font-family:'Frank Ruhl Libre',serif;font-size:1.5rem;font-weight:900;margin-bottom:20px">🎖️ התעודות שלי</h2>
+    <div class="empty" id="cert-empty"><div class="empty-i">🏆</div><div class="empty-t">עדיין אין תעודות</div><div class="empty-d">שבור שיא ראשון וקבל תעודה דיגיטלית!</div><button class="btn-lg" onclick="nav('submit')">📹 שלח שיא עכשיו</button></div>
+    <div class="cg" id="cert-grid" style="display:none"></div>
+    <div style="margin-top:28px;color:var(--gray);font-size:.83rem;margin-bottom:12px">🌟 <strong style="color:var(--gold)">זהב</strong> = מחזיק שיא כרגע &nbsp;|&nbsp; <strong style="color:#C0C0C0">כסף</strong> = השיא נשבר</div>
+  </div>
+</div>
+
+<!-- ====== FORUM ====== -->
+<div id="page-forum" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">💬 פורום קהילתי</h1>
+    <p class="pst">שתף הישגים, שאל שאלות, עודד שיאנים</p>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;flex-wrap:wrap;gap:10px">
+      <div class="tabs">
+        <button class="tab active">כל הנושאים</button>
+        <button class="tab">שיאים חדשים</button>
+        <button class="tab">טיפים</button>
+        <button class="tab">שאלות</button>
+      </div>
+      <button class="btn-lg" style="padding:9px 18px;font-size:.86rem" onclick="openNewPost()">+ פוסט חדש</button>
+    </div>
+    <div class="empty" id="forum-empty"><div class="empty-i">💬</div><div class="empty-t">הפורום עדיין ריק</div><div class="empty-d">היה הראשון לפתוח דיון!</div><button class="btn-gd" onclick="openNewPost()">+ פתח פוסט ראשון</button></div>
+    <div id="forum-posts"></div>
+  </div>
+</div>
+
+<!-- ====== LEADERBOARD ====== -->
+<div id="page-leaderboard" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <div class="shdr"><div class="eye">👑 שיאנים</div><h2 class="stitle">לוח השיאנים הלאומי</h2></div>
+    <div class="lb" style="max-width:880px;margin:0 auto"><div class="lb-h"><span style="font-size:1.3rem">🏆</span><span class="lb-ht">טבלת שיאנים ישראל 2026</span></div><div class="lb-empty">עדיין לא נרשמו שיאים. היה הראשון לשבור שיא! 🚀</div></div>
+  </div>
+</div>
+
+<!-- ====== SHOP ====== -->
+<div id="page-shop" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">🛍️ חנות תעודות</h1>
+    <p class="pst">הורד את התעודה הרשמית שלך בפורמט A4 מהודר</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;flex-wrap:wrap">
+      <div>
+        <div style="font-size:.8rem;color:var(--gold);font-weight:700;margin-bottom:14px;letter-spacing:1px">תצוגה מקדימה — A4</div>
+        <div class="shop-cert-a4">
+          <div class="a4-wm">שיאי ישראל</div>
+          <div class="top-stripe"></div>
+          <div class="a4-star">✡️</div>
+          <div class="a4-brand">Israel Records Entertainment</div>
+          <div class="a4-sub">שיאי ישראל</div>
+          <div class="a4-div"></div>
+          <div class="a4-by">מוענק בגאווה ל</div>
+          <div class="a4-name">ישראל ישראלי</div>
+          <div class="a4-rec">שיא ישראל בהחזקת נשימה מתחת למים – 8 דקות ו-42 שניות<br>הושג ע"י ישראל ישראלי<br>חולון, ישראל</div>
+          <div class="a4-div"></div>
+          <div class="a4-foot"><span>מספר תעודה: IRE-2026-4821</span><span>ינואר 2026</span></div>
+          <div class="a4-copy">Israel Records Entertainment 2026 © כל הזכויות שמורות • עם ישראל חי 🇮🇱</div>
+          <div class="bot-stripe"></div>
+        </div>
+      </div>
+      <div>
+        <div style="background:rgba(0,18,51,.8);border:1px solid rgba(212,175,55,.2);border-radius:16px;padding:28px">
+          <h3 style="font-size:1.2rem;font-weight:900;margin-bottom:6px">🎖️ תעודה רשמית A4</h3>
+          <p style="color:var(--gray);font-size:.85rem;margin-bottom:20px;line-height:1.6">תעודה מהודרת בגודל A4, עם לוגו מגן דוד זהב, עיצוב דגל ישראל וסימן מים למניעת זיוף</p>
+          <div style="background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.3);border-radius:10px;padding:16px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center">
+            <span style="font-size:.95rem">🏆 תעודה דיגיטלית PDF</span>
+            <span style="font-weight:900;color:var(--gold);font-size:1.3rem">₪19.90</span>
+          </div>
+          <div class="pops">
+            <div class="pop" onclick="selPay(this,'card')"><div class="pop-i">💳</div>כרטיס אשראי</div>
+            <div class="pop" onclick="selPay(this,'paypal')"><div class="pop-i">🅿️</div>PayPal</div>
+          </div>
+          <div class="fg"><label class="fl">מספר כרטיס</label><input class="fi" type="text" placeholder="XXXX XXXX XXXX XXXX" maxlength="19"></div>
+          <div style="display:flex;gap:12px">
+            <div class="fg" style="flex:1"><label class="fl">תוקף</label><input class="fi" type="text" placeholder="MM/YY" maxlength="5"></div>
+            <div class="fg" style="flex:1"><label class="fl">CVV</label><input class="fi" type="text" placeholder="XXX" maxlength="4"></div>
+          </div>
+          <button class="fsub" onclick="handleShopPay()">💳 שלם והורד תעודה</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== ARCHIVE ====== -->
+<div id="page-archive" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">📚 ארכיון</h1>
+    <p class="pst">תמונות, כתבות ופרופילי שיאנים</p>
+    <div class="tabs">
+      <button class="tab active" onclick="archTab(this,'photos')">🖼️ תמונות</button>
+      <button class="tab" onclick="archTab(this,'articles')">📰 כתבות</button>
+      <button class="tab" onclick="archTab(this,'champions')">🏆 פרופילי שיאנים</button>
+    </div>
+    <div id="arch-c"><div class="arch-ph"><div style="font-size:2.8rem;margin-bottom:10px">🖼️</div><div style="font-size:.95rem;font-weight:700;color:var(--gray)">תמונות יתווספו בקרוב</div></div></div>
+  </div>
+</div>
+
+<!-- ====== STATS ====== -->
+<div id="page-stats" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">📊 סטטיסטיקות</h1>
+    <p class="pst">נתונים ומספרים על שיאני ישראל</p>
+    <div class="scards">
+      <div class="scard"><div class="scard-n" id="st1">0</div><div class="scard-l">סה"כ שיאים מאושרים</div></div>
+      <div class="scard"><div class="scard-n" id="st2">0</div><div class="scard-l">שיאנים רשומים</div></div>
+      <div class="scard"><div class="scard-n">0</div><div class="scard-l">שיאים השבוע</div></div>
+      <div class="scard"><div class="scard-n">0</div><div class="scard-l">שיאים השנה</div></div>
+      <div class="scard"><div class="scard-n">0</div><div class="scard-l">קטגוריות פעילות</div></div>
+      <div class="scard"><div class="scard-n">100%</div><div class="scard-l">דיוק שופט AI</div></div>
+    </div>
+    <div class="empty"><div class="empty-i">📊</div><div class="empty-t">גרפים יופיעו לאחר שיירשמו שיאים</div></div>
+  </div>
+</div>
+
+<!-- ====== ABOUT ====== -->
+<div id="page-about" class="page">
+  <div class="ip">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">🇮🇱 אודות Israel Records Entertainment</h1>
+    <p class="pst">הסיפור שלנו, המטרה שלנו, החזון שלנו</p>
+    <div class="ab-hero">
+      <svg class="star-svg" viewBox="0 0 100 100" fill="none" style="width:60px;height:60px;margin:0 auto 16px;display:block">
+        <polygon points="50,8 90,72 10,72" fill="none" stroke="url(#g2)" stroke-width="3.5"/>
+        <polygon points="50,92 10,28 90,28" fill="none" stroke="url(#g2)" stroke-width="3.5"/>
+        <circle cx="50" cy="50" r="9" fill="url(#g2)" opacity=".4"/>
+        <defs><linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0D060"/><stop offset="50%" stop-color="#D4AF37"/><stop offset="100%" stop-color="#A8860A"/></linearGradient></defs>
+      </svg>
+      <div class="ab-mono">
+        ישראל היא אומה של גיבורים, של חלוצים, של אנשים שסירבו לקבל את המילה "אי אפשר".<br><br>
+        Israel Records Entertainment נולדה מתוך חזון אחד פשוט: <strong style="color:var(--gold)">כל ישראלי יכול להיות אגדה.</strong><br><br>
+        במשך שנים הסתמכנו על ספרי שיאים זרים, על חברות חיצוניות, על מותגים שאינם ישראלים כדי להכיר בהישגים של בני עמנו. הגיע הזמן לשנות את זה.<br><br>
+        אנחנו כאן כדי לבנות פלטפורמה <strong style="color:var(--gold)">כחול-לבן</strong> — ישראלית בנשמה, ישראלית בטכנולוגיה, ישראלית בגאווה. מקום שבו כל אחד, מאילת ועד קריית שמונה, יוכל לתעד את הישגו, לשלוח אותו לשופט ה-AI שלנו, ולקבל תעודה רשמית שתאמר לעולם: <em>"אני שיאן ישראל."</em><br><br>
+        אבל החזון שלנו הולך רחוק יותר.<br><br>
+        אנחנו חולמים על <strong style="color:var(--gold)">ספר השיאים של ישראל</strong> — ספר פיזי שיצא לאור עם כל השיאנים שנרשמו בפלטפורמה שלנו. ספר שיעמוד על מדפים בבתים ישראלים, בספריות, בבתי ספר. ספר שיראה לדורות הבאים מה ישראל מסוגלת לעשות.<br><br>
+        אתם השיאנים העתידים שלנו. ביחד נכתוב את ההיסטוריה.<br><br>
+        <strong style="color:var(--gold)">עם ישראל חי. 🇮🇱</strong>
+      </div>
+    </div>
+    <div class="ab-vals">
+      <div class="ab-v"><div class="ab-vi">🇮🇱</div><div class="ab-vt">כחול לבן</div><div class="ab-vd">פלטפורמה ישראלית לחלוטין, ללא תלות בחברות זרות</div></div>
+      <div class="ab-v"><div class="ab-vi">🤖</div><div class="ab-vt">טכנולוגיה מתקדמת</div><div class="ab-vd">שופט AI ישראלי שמאמת שיאים בדיוק מקסימלי</div></div>
+      <div class="ab-v"><div class="ab-vi">🏆</div><div class="ab-vt">שקיפות מלאה</div><div class="ab-vd">כל שיא מתועד, מאושר ונשמר לנצח</div></div>
+      <div class="ab-v"><div class="ab-vi">📖</div><div class="ab-vt">ספר השיאים</div><div class="ab-vd">חזון להוציא את ספר השיאים הישראלי הרשמי הראשון</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== FAQ ====== -->
+<div id="page-faq" class="page">
+  <div class="ip">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">❓ שאלות נפוצות</h1>
+    <p class="pst">כל מה שרצית לדעת</p>
+    <div id="faq-list"></div>
+  </div>
+</div>
+
+<!-- ====== CONTACT ====== -->
+<div id="page-contact" class="page">
+  <div class="ip-w">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">📬 צור קשר</h1>
+    <p class="pst">אנחנו כאן לעזור!</p>
+    <div class="cgrd">
+      <div class="ci-card">
+        <div class="ci-item"><div class="ci-ic">📍</div><div><div class="ci-lb">משרדים</div><div class="ci-vl">משמר השבעה, ישראל</div></div></div>
+        <div class="ci-item"><div class="ci-ic">📧</div><div><div class="ci-lb">מייל</div><div class="ci-vl" style="word-break:break-all;font-size:.8rem">IsraelRecordsEntertainment@Gmail.com</div></div></div>
+        <div class="ci-item"><div class="ci-ic">🇮🇱</div><div><div class="ci-lb">מדינה</div><div class="ci-vl">ישראל</div></div></div>
+      </div>
+      <div class="cf-card">
+        <h3 style="font-size:1.15rem;font-weight:800;margin-bottom:18px">השאר לנו הודעה</h3>
+        <div class="fg"><label class="fl">שם מלא</label><input class="fi" type="text" placeholder="השם שלך"></div>
+        <div class="fg"><label class="fl">מייל</label><input class="fi" type="email" placeholder="your@email.com"></div>
+        <div class="fg"><label class="fl">נושא</label><select class="fi"><option>שאלה כללית</option><option>בעיה טכנית</option><option>ערעור על החלטת AI</option><option>שיתוף פעולה</option><option>אחר</option></select></div>
+        <div class="fg"><label class="fl">הפנייה שלך</label><textarea class="fi" rows="5" placeholder="כתוב את פנייתך כאן..."></textarea></div>
+        <button class="fsub" onclick="toast('✅ ההודעה נשלחה! נחזור אליך בקרוב.')">📨 שלח הודעה</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== PRIVACY ====== -->
+<div id="page-privacy" class="page">
+  <div class="ip">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">🔒 מדיניות פרטיות</h1><p class="pst">עדכון: ינואר 2026</p>
+    <div class="legal-c"><div class="legal-h">1. איסוף מידע</div><p class="legal-p">Israel Records Entertainment אוספת מידע אישי שאתה מספק בעת ההרשמה: שם, מייל, עיר, תמונת פרופיל וסרטוני שיאים.</p></div>
+    <div class="legal-c"><div class="legal-h">2. שימוש במידע</div><p class="legal-p">המידע משמש לניהול חשבונך, אימות שיאים, שליחת תעודות ושיפור השירות. <strong>לא נמכור את פרטיך לצדדים שלישיים.</strong></p></div>
+    <div class="legal-c"><div class="legal-h">3. שמירת מידע</div><p class="legal-p">שיאים מאושרים עשויים להתפרסם בפומבי. ניתן לבקש מחיקת חשבון ב: <strong>IsraelRecordsEntertainment@Gmail.com</strong></p></div>
+    <div class="legal-c"><div class="legal-h">4. קוקיות</div><p class="legal-p">האתר משתמש בקוקיות לשיפור חוויית הגלישה. השימוש באתר מהווה הסכמה.</p></div>
+    <div class="legal-c"><div class="legal-h">5. זכויות המשתמש</div><p class="legal-p">יש לך זכות לעיין, לתקן או למחוק מידע אישי. פנה ל: <strong>IsraelRecordsEntertainment@Gmail.com</strong></p></div>
+  </div>
+</div>
+
+<!-- ====== TOS ====== -->
+<div id="page-tos" class="page">
+  <div class="ip">
+    <button class="back-btn" onclick="nav('home')">← חזור</button>
+    <h1 class="pt">📜 תנאי שימוש</h1><p class="pst">עדכון: ינואר 2026</p>
+    <div class="legal-c"><div class="legal-h">1. קבלת התנאים</div><p class="legal-p">השימוש בפלטפורמת Israel Records Entertainment מהווה הסכמה מלאה לתנאי שימוש אלה.</p></div>
+    <div class="legal-c"><div class="legal-h">2. כשירות ורישום</div><p class="legal-p">השירות פתוח לכל מי שמלאו לו 16 שנים. קטינים בין 16–18 נדרשים לאישור הורים בכתב.</p></div>
+    <div class="legal-c"><div class="legal-h">3. תנאי העלאת סרטונים</div><p class="legal-p">בהעלאת סרטון אתה מאשר: הסרטון אמיתי ולא נערך, קיבלת הסכמת כל המופיעים בו, אין בו תוכן פוגעני, ואתה מעניק ל-IRE זכות שימוש לצורכי האתר.</p></div>
+    <div class="legal-c" style="border-color:rgba(255,100,100,.4)">
+      <div class="legal-h" style="color:#ff6b6b">⚠️ 4. כתב ויתור — חשוב ביותר</div>
+      <p class="legal-p"><strong style="color:#fff">Israel Records Entertainment אינה אחראית, בשום אופן ובשום נסיבות, לכל נזק גופני, בריאותי, נפשי, כלכלי או אחר שעלול להיגרם בעת ניסיון לשבור שיא.</strong></p>
+      <p class="legal-p">ניסיון לשבור שיאים עלול להיות מסוכן. <strong>אתה נושא באחריות הבלעדית לבטיחותך.</strong> מומלץ להיוועץ ברופא לפני ניסיון הכרוך במאמץ גופני.</p>
+      <p class="legal-p"><strong style="color:#fff">לא תתאפשר כל תביעה, דרישת פיצוי או תלונה משפטית כנגד Israel Records Entertainment, מנהליה או עובדיה בגין נזק שנגרם במהלך ניסיון לשיא.</strong></p>
+    </div>
+    <div class="legal-c"><div class="legal-h">5. קניין רוחני</div><p class="legal-p">כל תכני האתר, לוגו, עיצוב ושיטת האימות הם רכוש בלעדי של Israel Records Entertainment.</p></div>
+    <div class="legal-c"><div class="legal-h">6. דין ושיפוט</div><p class="legal-p">תנאים אלה כפופים לחוק הישראלי. כל מחלוקת תידון בבתי המשפט המוסמכים בישראל.</p></div>
+  </div>
+</div>
+
+<!-- ====== AUTH MODAL ====== -->
+<div class="mo" id="authMo">
+  <div class="mb">
+    <button class="mc-close" onclick="closeMo('authMo')">✕</button>
+    <div class="ms">✡️</div>
+    <h2 class="mt" id="auth-t">הצטרף לשיאני ישראל</h2>
+    <p class="msub" id="auth-s">צור פרופיל בחינם ושבור שיאים</p>
+    <div id="reg-fields">
+      <div class="fg"><label class="fl">שם מלא</label><input class="fi" type="text" id="rname" placeholder="השם שלך"></div>
+    </div>
+    <div class="fg"><label class="fl">אימייל</label><input class="fi" type="email" id="remail" placeholder="your@email.com"></div>
+    <div class="fg"><label class="fl">סיסמה</label><input class="fi" type="password" id="rpass" placeholder="••••••••"></div>
+    <div class="tos-row" id="tos-row">
+      <input type="checkbox" id="tosChk">
+      <label for="tosChk">אני מאשר/ת את <a onclick="navClose('tos')">תנאי השימוש</a> ו<a onclick="navClose('privacy')">מדיניות הפרטיות</a>, כולל ויתור על תביעה בגין נזק גופני.</label>
+    </div>
+    <button class="fsub" id="auth-btn" onclick="doAuth()">הצטרף עכשיו 🚀</button>
+    <div class="mswitch" id="auth-sw">כבר יש לך חשבון? <a onclick="openAuth('login')">כניסה</a></div>
+  </div>
+</div>
+
+<!-- ====== PDF MODAL ====== -->
+<div class="pm-wrap" id="pdfMo">
+  <div class="mb">
+    <button class="mc-close" onclick="closeMo('pdfMo')">✕</button>
+    <div class="ms">🎖️</div>
+    <h2 class="mt">הורדה והדפסה</h2>
+    <p class="msub">הורד את התעודה שלך כ-PDF</p>
+    <div class="pops">
+      <div class="pop" onclick="selPay(this,'card')"><div class="pop-i">💳</div>כרטיס אשראי</div>
+      <div class="pop" onclick="selPay(this,'paypal')"><div class="pop-i">🅿️</div>PayPal</div>
+    </div>
+    <div class="fg"><label class="fl">מספר כרטיס</label><input class="fi" type="text" placeholder="XXXX XXXX XXXX XXXX" maxlength="19"></div>
+    <div style="display:flex;gap:12px"><div class="fg" style="flex:1"><label class="fl">תוקף</label><input class="fi" type="text" placeholder="MM/YY" maxlength="5"></div><div class="fg" style="flex:1"><label class="fl">CVV</label><input class="fi" type="text" placeholder="XXX" maxlength="4"></div></div>
+    <div style="background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.3);border-radius:8px;padding:13px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center"><span style="font-size:.88rem">🎖️ תעודה דיגיטלית PDF</span><span style="font-weight:900;color:var(--gold)">₪19.90</span></div>
+    <button class="fsub" onclick="doPay()">💳 שלם ולהורדה</button>
+  </div>
+</div>
+
+<!-- ====== NEW POST MODAL ====== -->
+<div class="pm-wrap" id="postMo">
+  <div class="mb">
+    <button class="mc-close" onclick="closeMo('postMo')">✕</button>
+    <div class="ms">💬</div>
+    <h2 class="mt">פוסט חדש</h2>
+    <div class="fg"><label class="fl">כותרת</label><input class="fi" type="text" id="pt-t" placeholder="כותרת מעניינת..."></div>
+    <div class="fg"><label class="fl">קטגוריה</label><select class="fi" id="pt-c"><option>שיאים חדשים</option><option>טיפים</option><option>שאלות</option><option>אתגרים</option><option>כללי</option></select></div>
+    <div class="fg"><label class="fl">תוכן</label><textarea class="fi" id="pt-b" rows="5" placeholder="כתוב את הפוסט שלך..."></textarea></div>
+    <button class="fsub" onclick="pubPost()">📢 פרסם</button>
+  </div>
+</div>
+
+<div class="toast" id="toast-el"></div>
+
+<style>
+@keyframes prog{from{width:0}to{width:87%}}
+#pbar{animation:prog 3s ease forwards}
+</style>
+
+<script>
+// ---- DATA ----
+const CATS=[
+  {icon:'💪',name:'כוח וסיבולת'},{icon:'🧠',name:'זיכרון ומוח'},
+  {icon:'🎨',name:'אמנות ויצירה'},{icon:'🍔',name:'אוכל ואכילה'},
+  {icon:'⚽',name:'ספורט'},{icon:'🎭',name:'בידור ומופעים'},
+  {icon:'🔬',name:'מדע וטכנולוגיה'},{icon:'🌿',name:'טבע וסביבה'},
+  {icon:'🎵',name:'מוזיקה'},{icon:'🏗️',name:'בנייה ויצירה'},
+  {icon:'🚀',name:'מהירות ותגובה'},{icon:'🤸',name:'גמישות ואקרובטיקה'},
+];
+let records=[];
+let users=0;
+let posts=[];
+let currentCategory = '';
+
+// ---- NAVIGATION ----
+function nav(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const el=document.getElementById('page-'+page);
+  if(el){el.classList.add('active');window.scrollTo(0,0);}
+  document.querySelectorAll('nav a').forEach(a=>a.classList.remove('active'));
+  const na=document.getElementById('n-'+page);
+  if(na)na.classList.add('active');
+}
+
+// ---- RENDER CATEGORIES ----
+function renderCats(){
+  const html=CATS.map(c=>`<a class="ccard" onclick="navCategory('${c.name}')"><div class="ci">${c.icon}</div><div class="cn">${c.name}</div><div class="cc">${getCategoryCount(c.name)} שיאים פעילים</div></a>`).join('');
+  const hc=document.getElementById('home-cats');
+  const fc=document.getElementById('cats-full');
+  if(hc)hc.innerHTML=html;
+  if(fc)fc.innerHTML=html;
+}
+
+function getCategoryCount(catName){
+  return records.filter(r=>r.cat===catName).length;
+}
+
+function navCategory(catName){
+  currentCategory = catName;
+  nav('category-view');
+  renderCategoryView();
+}
+
+function renderCategoryView(){
+  const title = document.getElementById('cat-title');
+  const desc = document.getElementById('cat-desc');
+  const content = document.getElementById('category-content');
+  
+  title.textContent = `🏅 שיאים בקטגוריה: ${currentCategory}`;
+  desc.textContent = `השיאים הנמדגים בקטגוריה ${currentCategory}`;
+  
+  const catRecords = records.filter(r => r.cat === currentCategory);
+  
+  if(catRecords.length === 0){
+    content.innerHTML = `<div class="empty"><div class="empty-i">🏆</div><div class="empty-t">עדיין אין שיאים בקטגוריה זו</div><div class="empty-d">היה הראשון לשבור שיא בקטגוריה זו!</div><button class="btn-lg" onclick="nav('submit')">📹 שלח שיא ראשון</button></div>`;
+    return;
+  }
+  
+  content.innerHTML = `
+    <div class="lb">
+      <div class="lb-h">
+        <span style="font-size:1.3rem">🏆</span>
+        <span class="lb-ht">שיאי ${currentCategory} 2026</span>
+      </div>
+      ${catRecords.map((r, i) => `
+        <div class="lb-r">
+          <div class="lb-rk">${i+1}</div>
+          <div class="lb-av">${r.icon || '🏆'}</div>
+          <div class="lb-in">
+            <div class="lb-nm">${r.name}</div>
+            <div class="lb-rc">${r.result} • ${r.date}</div>
+          </div>
+          <div class="lb-bg">${r.recTitle}</div>
+        </div>
+      `).join('')}
+    </div>
+  `;
+}
+renderCats();
+
+// ---- CHALLENGE AREA ----
+function renderChallenges(){
+  const cc=document.getElementById('challenge-content');
+  if(!records.length){
+    cc.innerHTML=`
+      <div class="challenge-cat">
+        <div class="chal-cat-title">💪 כוח וסיבולת</div>
+        <div class="chal-podium">
+          <div class="chal-card p1">
+            <div class="chal-video">🏆<div class="chal-place">🥇</div></div>
+            <div class="chal-info">
+              <div class="chal-name">החזקת נשימה מתחת למים</div>
+              <div class="chal-result g">8 דקות ו-42 שניות</div>
+              <div class="judge-strip">
+                <div class="judge-img">👨‍⚖️</div>
+                <div class="judge-info">
+                  <div class="judge-title">שיאי ישראל — אושר</div>
+                  <div>החזקת נשימה מתחת למים</div>
+                  <div>8:42 • ינואר 2026</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="chal-card p2">
+            <div class="chal-video">🏆<div class="chal-place">🥈</div></div>
+            <div class="chal-info">
+              <div class="chal-name">הליכה על ידיים</div>
+              <div class="chal-result s">100 מטר</div>
+            </div>
+          </div>
+          <div class="chal-card p3">
+            <div class="chal-video">🏆<div class="chal-place">🥉</div></div>
+            <div class="chal-info">
+              <div class="chal-name">לחיצות כתף</div>
+              <div class="chal-result b">50 חזרות</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="challenge-cat">
+        <div class="chal-cat-title">🧠 זיכרון ומוח</div>
+        <div class="chal-podium">
+          <div class="chal-card p1">
+            <div class="chal-video">🧠<div class="chal-place">🥇</div></div>
+            <div class="chal-info">
+              <div class="chal-name">暗記 חמשים מספרים</div>
+              <div class="chal-result g">50 מספרים</div>
+              <div class="judge-strip">
+                <div class="judge-img">👨‍⚖️</div>
+                <div class="judge-info">
+                  <div class="judge-title">שיאי ישראל — אושר</div>
+                  <div>暗記 חמשים מספרים</div>
+                  <div>50 • ינואר 2026</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="chal-card p2">
+            <div class="chal-video">🧠<div class="chal-place">🥈</div></div>
+            <div class="chal-info">
+              <div class="chal-name">פותר קוביות רוביק</div>
+              <div class="chal-result s">3 שניות</div>
+            </div>
+          </div>
+          <div class="chal-card p3">
+            <div class="chal-video">🧠<div class="chal-place">🥉</div></div>
+            <div class="chal-info">
+              <div class="chal-name">קריאה במהירות</div>
+              <div class="chal-result b">1000 מילים לדקה</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="challenge-cat">
+        <div class="chal-cat-title">🍔 אוכל ואכילה</div>
+        <div class="chal-podium">
+          <div class="chal-card p1">
+            <div class="chal-video">🍔<div class="chal-place">🥇</div></div>
+            <div class="chal-info">
+              <div class="chal-name">אוכלי פיצה</div>
+              <div class="chal-result g">10 פיצות</div>
+              <div class="judge-strip">
+                <div class="judge-img">👨‍⚖️</div>
+                <div class="judge-info">
+                  <div class="judge-title">שיאי ישראל — אושר</div>
+                  <div>אוכלי פיצה</div>
+                  <div>10 • ינואר 2026</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="chal-card p2">
+            <div class="chal-video">🍔<div class="chal-place">🥈</div></div>
+            <div class="chal-info">
+              <div class="chal-name">אוכלי הוט-דוג</div>
+              <div class="chal-result s">50 хот-דогים</div>
+            </div>
+          </div>
+          <div class="chal-card p3">
+            <div class="chal-video">🍔<div class="chal-place">🥉</div></div>
+            <div class="chal-info">
+              <div class="chal-name">שותים מים</div>
+              <div class="chal-result b">5 ליטר</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div style="text-align:center;margin-top:40px;color:var(--gray)">
+        <p>⚠️ שיאים אלו מוצגים לצורך דוגמה בלבד</p>
+        <p>הירשם ושבור שיא אמיתי כדי להופיע כאן!</p>
+        <button class="btn-lg" onclick="nav('submit')">📹 שלח שיא ראשון!</button>
+      </div>
+    `;
+    return;
+  }
+  
+  // Group by category
+  const byCat={};
+  records.forEach(r=>{if(!byCat[r.cat])byCat[r.cat]=[];byCat[r.cat].push(r);});
+  cc.innerHTML=Object.entries(byCat).map(([cat,recs])=>`
+    <div class="challenge-cat">
+      <div class="chal-cat-title">${cat}</div>
+      <div class="chal-podium">
+        ${recs.slice(0,3).map((r,i)=>`
+        <div class="chal-card p${i+1}">
+          <div class="chal-video">${r.icon||'🏆'}<div class="chal-place">${['🥇','🥈','🥉'][i]}</div></div>
+          <div class="chal-info">
+            <div class="chal-name">${r.name}</div>
+            <div class="chal-result ${['g','s','b'][i]}">${r.result}</div>
+            ${i===0?`<div class="judge-strip"><div class="judge-img">👨‍⚖️</div><div class="judge-info"><div class="judge-title">שיאי ישראל — אושר</div><div>${r.recTitle}</div><div>${r.result} • ${r.date}</div></div></div>`:''}
+          </div>
+        </div>`).join('')}
+      </div>
+    </div>`).join('');
+}
+
+// ---- AUTH ----
+function openAuth(type){
+  const isLogin=type==='login';
+  document.getElementById('auth-t').textContent=isLogin?'ברוך הבא!':'הצטרף לשיאני ישראל';
+  document.getElementById('auth-s').textContent=isLogin?'היכנס לחשבונך':'צור פרופיל בחינם';
+  document.getElementById('reg-fields').style.display=isLogin?'none':'block';
+  document.getElementById('tos-row').style.display=isLogin?'none':'flex';
+  document.getElementById('auth-btn').textContent=isLogin?'כניסה ←':'הצטרף עכשיו 🚀';
+  document.getElementById('auth-sw').innerHTML=isLogin?'אין לך חשבון? <a onclick="openAuth(\'register\')">הרשמה חינם</a>':'כבר יש לך חשבון? <a onclick="openAuth(\'login\')">כניסה</a>';
+  document.getElementById('authMo').classList.add('open');
+}
+function doAuth(){
+  const isLogin=document.getElementById('reg-fields').style.display==='none';
+  if(!isLogin&&!document.getElementById('tosChk').checked){toast('⚠️ יש לאשר את תנאי השימוש');return;}
+  const email=document.getElementById('remail').value.trim();
+  const pass=document.getElementById('rpass').value.trim();
+  if(!email||!pass){toast('⚠️ אנא מלא את כל השדות');return;}
+  const name=document.getElementById('rname').value.trim();
+  if(name&&!isLogin){document.getElementById('pname').textContent=name;users++;updateStats();}
+  closeMo('authMo');
+  toast(isLogin?'👋 ברוך הבא!':'🎉 ברוך הבא לשיאני ישראל!');
+  setTimeout(()=>nav('profile'),600);
+}
+function navClose(p){closeMo('authMo');nav(p);}
+
+// ---- MODALS ----
+function closeMo(id){document.getElementById(id).classList.remove('open');}
+['authMo','pdfMo','postMo'].forEach(id=>{
+  document.getElementById(id).addEventListener('click',function(e){if(e.target===this)closeMo(id);});
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')['authMo','pdfMo','postMo'].forEach(id=>closeMo(id));});
+
+// ---- AVATAR ----
+function handleAv(e){
+  const f=e.target.files[0];if(!f)return;
+  const r=new FileReader();
+  r.onload=ev=>{
+    const av=document.getElementById('pav');
+    av.style.backgroundImage=`url(${ev.target.result})`;
+    av.style.backgroundSize='cover';av.style.backgroundPosition='center';
+    av.textContent='';
+  };r.readAsDataURL(f);toast('✅ תמונת פרופיל עודכנה!');
+}
+
+// ---- BIO ----
+function editBio(){
+  const d=document.getElementById('pbio-d'),e=document.getElementById('pbio-e');
+  e.value=d.textContent==='לחץ כאן להוספת ביוגרפיה...'?'':d.textContent;
+  d.style.display='none';e.style.display='block';e.focus();
+}
+function saveBio(){
+  const d=document.getElementById('pbio-d'),e=document.getElementById('pbio-e');
+  d.textContent=e.value.trim()||'לחץ כאן להוספת ביוגרפיה...';
+  d.style.display='block';e.style.display='none';
+}
+
+// ---- FORUM ----
+function openNewPost(){document.getElementById('postMo').classList.add('open');}
+function pubPost(){
+  const t=document.getElementById('pt-t').value.trim();
+  const b=document.getElementById('pt-b').value.trim();
+  if(!t||!b){toast('⚠️ אנא מלא כותרת ותוכן');return;}
+  posts.unshift({title:t,cat:document.getElementById('pt-c').value,time:'עכשיו',replies:0});
+  document.getElementById('postMo').classList.remove('open');
+  document.getElementById('pt-t').value='';document.getElementById('pt-b').value='';
+  renderPosts();toast('📢 הפוסט פורסם!');
+}
+function renderPosts(){
+  const fe=document.getElementById('forum-empty');
+  const fp=document.getElementById('forum-posts');
+  if(!posts.length){fe.style.display='block';fp.innerHTML='';return;}
+  fe.style.display='none';
+  fp.innerHTML=posts.map(p=>`<div class="ft"><div class="ft-av">👤</div><div class="ft-in"><div class="ft-t">${p.title}</div><div class="ft-m">אנונימי • ${p.time} • ${p.cat}</div></div><div class="ft-r"><strong>${p.replies}</strong>תגובות</div></div>`).join('');
+}
+
+// ---- PAYMENT ----
+function selPay(el,t){document.querySelectorAll('.pop').forEach(p=>p.classList.remove('sel'));el.classList.add('sel');}
+function doPay(){closeMo('pdfMo');toast('✅ תשלום הושלם! התעודה תוריד בקרוב.');}
+function handleShopPay(){toast('✅ תשלום הושלם! הורדת התעודה תתחיל בקרוב.');}
+
+// ---- ARCHIVE TABS ----
+function archTab(el,t){
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));el.classList.add('active');
+  const labels={photos:'🖼️ תמונות יתווספו בקרוב',articles:'📰 כתבות יתווספו בקרוב',champions:'🏆 פרופילי שיאנים יתווספו בקרוב'};
+  document.getElementById('arch-c').innerHTML=`<div class="arch-ph"><div style="font-size:2.8rem;margin-bottom:10px">${t==='photos'?'🖼️':t==='articles'?'📰':'🏆'}</div><div style="color:var(--gray);font-size:.95rem;font-weight:700">${labels[t]}</div></div>`;
+}
+
+// ---- STATS UPDATE ----
+function updateStats(){
+  const rc=records.length;
+  document.getElementById('stat-records').textContent=rc;
+  document.getElementById('stat-users').textContent=users;
+  const st1=document.getElementById('st1');const st2=document.getElementById('st2');
+  if(st1)st1.textContent=rc;if(st2)st2.textContent=users;
+  
+  // Update additional stats
+  const st3=document.getElementById('st3');const st4=document.getElementById('st4');
+  const st5=document.getElementById('st5');const st6=document.getElementById('st6');
+  if(st3)st3.textContent=rc; // שיאים השבוע
+  if(st4)st4.textContent=rc; // שיאים השנה
+  if(st5)st5.textContent=CATS.length; // קטגוריות פעילות
+  if(st6)st6.textContent='100%'; // דיוק שופט AI
+}
+
+// ---- FAQ ----
+const FAQS=[
+  {q:'כיצד מתבצע אימות השיא?',a:'שופט ה-AI מנתח את הסרטון שהגשת — בודק איכות, מזהה פעולה, מודד ביצועים ומשווה מול שיאים קיימים. התהליך אורך 2-5 דקות.'},
+  {q:'האם ההרשמה בחינם?',a:'כן! ההרשמה והגשת שיאים בחינם לחלוטין. תשלום הוא רק להורדת תעודה כ-PDF (₪19.90).'},
+  {q:'כמה עולה להוריד תעודה?',a:'₪19.90 לתעודה דיגיטלית A4 בעיצוב רשמי. ניתן לשלם בכרטיס אשראי או PayPal.'},
+  {q:'כמה זמן לוקח לקבל אישור?',a:'שופט ה-AI מנתח כל סרטון תוך 2-5 דקות. לאחר אישור, התעודה נשלחת למייל שלך.'},
+  {q:'מה קורה אם הסרטון נדחה?',a:'תקבל הסבר מפורט מה לא עמד בדרישות. תוכל לשלוח ניסיון מחדש ללא עלות.'},
+  {q:'איך אדע שהשיא שלי נשבר?',a:'תקבל התראה למייל. התעודה שלך בפרופיל תשנה מזהב לכסף, שמסמל שהשיא נשבר.'},
+  {q:'האם ניתן לשבור שיא של אחר?',a:'כן! כנס לאזור האתגרים, בחר שיא קיים ושלח ניסיון עולה. אם תנצח — השיא יעבור אליך.'},
+  {q:'מה גיל המינימום?',a:'גיל 16 לפחות. בין 16–18 נדרש אישור הורים בכתב לפני שליחת הניסיון.'},
+  {q:'האם הסרטון שלי יפורסם?',a:'שיאים מאושרים (מקום 1-3) מתפרסמים באזור האתגרים עם הסרטון. ניתן לבקש הסרה.'},
+  {q:'האם האתר בטוח לשימוש?',a:'האתר מאובטח. עם זאת, ניסיון שיאים עלול להיות מסוכן. Israel Records Entertainment אינה אחראית לנזק גופני. ראה תנאי שימוש.'},
+  {q:'מה ההבדל בין תעודה זהב לכסף?',a:'זהב = אתה מחזיק בשיא כרגע. כסף = מישהו שבר את השיא שלך. שניהן הישגים אמיתיים!'},
+  {q:'מתי יצא ספר השיאים הישראלי?',a:'ספר השיאים הישראלי הוא חלק מהחזון שלנו. ברגע שיצטברו מספיק שיאנים, נוציא לאור את הספר הראשון.'},
+  {q:'כיצד מגישים שיא חדש שלא קיים?',a:'בחר "הוסף שיא חדש", תאר את ההישג המוצע והגש סרטון. הצוות יבחן ויוסיף את הקטגוריה.'},
+  {q:'איך אפשר לפנות לתמיכה?',a:'שלח מייל ל-IsraelRecordsEntertainment@Gmail.com או השתמש בטופס "צור קשר" באתר.'},
+];
+function renderFaq(){
+  document.getElementById('faq-list').innerHTML=FAQS.map((f,i)=>`<div class="faq-i"><div class="faq-q" onclick="toggleFaq(${i})"><span>${f.q}</span><span id="fa-${i}">▼</span></div><div class="faq-a" id="faa-${i}">${f.a}</div></div>`).join('');
+}
+function toggleFaq(i){
+  const a=document.getElementById('faa-'+i),ar=document.getElementById('fa-'+i);
+  a.classList.toggle('open');ar.textContent=a.classList.contains('open')?'▲':'▼';
+}
+renderFaq();
+
+// ---- TOAST ----
+function toast(msg){
+  const t=document.getElementById('toast-el');
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),3000);
+}
+</script>
+</body>
+</html>
